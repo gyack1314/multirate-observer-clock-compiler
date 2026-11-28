@@ -1,0 +1,23 @@
+{
+  "costs": {
+    "read": 1,
+    "hold": 2,
+    "completed_sum": 3,
+    "same_tick": 1,
+    "emit": 1,
+    "previous": 1,
+    "add": 1
+  },
+  "profiles": {
+    "workbench": {
+      "work_per_tick": 20,
+      "state_words": 14
+    },
+    "field": {
+      "work_per_tick": 8,
+      "state_words": 5
+    }
+  },
+  "default_initial_hold": "absent",
+  "summary_window": "自上次该慢时钟结束后至本拍已完成的采样"
+}

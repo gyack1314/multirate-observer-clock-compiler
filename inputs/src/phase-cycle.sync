@@ -1,0 +1,5 @@
+clock a every 2 phase 0
+clock b every 3 phase 1
+let x on a = when coincides(b) then same_tick(y) else 0
+let y on b = when coincides(a) then same_tick(x) else 0
+emit x,y

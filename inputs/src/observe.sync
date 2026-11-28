@@ -1,0 +1,10 @@
+clock fast every 2 phase 0
+clock store every 3 phase 1
+clock summary every 6 phase 4
+input power : Number on fast
+input stored : Number on store
+input reset : Bool on store
+state carry on store init 0 = if reset then 0 else previous(carry) + stored
+let last_power on store = hold(power)
+let demand on summary = completed_sum(power) + same_tick(carry)
+emit last_power, demand
